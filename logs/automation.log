@@ -1,0 +1,106 @@
+2026-06-27 11:14:12 DEBUG TestNG:82 - suiteXmlPath: "D:\Core_Java\workspace\testng.xml"
+2026-06-27 11:14:13 TRACE Graph:52 - [Graph] ADDING NODE BaseClass.setup(java.lang.String,java.lang.String)[pri:0, instance:null] -1422203584
+2026-06-27 11:14:13 TRACE Graph:52 - [Graph] ================ SORTING
+2026-06-27 11:14:13 TRACE Graph:52 - [Graph] =============== DONE SORTING
+2026-06-27 11:14:13 TRACE Graph:52 - [Graph] ====== SORTED NODES
+2026-06-27 11:14:13 TRACE Graph:52 - [Graph] ====== END SORTED NODES
+2026-06-27 11:14:13 TRACE Graph:52 - [Graph] ADDING NODE BaseClass.teardown()[pri:0, instance:null] 828881271
+2026-06-27 11:14:13 TRACE Graph:52 - [Graph] ================ SORTING
+2026-06-27 11:14:13 TRACE Graph:52 - [Graph] =============== DONE SORTING
+2026-06-27 11:14:13 TRACE Graph:52 - [Graph] ====== SORTED NODES
+2026-06-27 11:14:13 TRACE Graph:52 - [Graph] ====== END SORTED NODES
+2026-06-27 11:14:13 TRACE Graph:52 - [Graph] ADDING NODE TC_AddProducttocart.Addtocart()[pri:0, instance:testCases.TC_AddProducttocart@7b94089b] -1419152580
+2026-06-27 11:14:13 TRACE Graph:52 - [Graph] ================ SORTING
+2026-06-27 11:14:13 TRACE Graph:52 - [Graph] =============== DONE SORTING
+2026-06-27 11:14:13 TRACE Graph:52 - [Graph] ====== SORTED NODES
+2026-06-27 11:14:13 TRACE Graph:52 - [Graph] ====== END SORTED NODES
+2026-06-27 11:14:13 INFO  Utils:112 - [TestNG] Running:
+  D:\Core_Java\workspace\testng.xml
+
+2026-06-27 11:14:22 INFO  TC_AddProducttocart:17 - ******************LoginTest Started******************
+2026-06-27 11:14:24 INFO  TC_AddProducttocart:24 - ******************Log in Sucessfull ******************
+2026-06-27 11:14:25 INFO  TC_AddProducttocart:29 - ******************clicked on Men Collection ******************
+2026-06-27 11:14:36 INFO  TC_AddProducttocart:32 - ******************clicked on Img52 ******************
+2026-06-27 11:14:48 TRACE Graph:52 - [Graph] ADDING NODE TC_AddProducttocart.Addtocart()[pri:0, instance:testCases.TC_AddProducttocart@7b94089b] -1419152580
+2026-06-27 11:14:48 TRACE Graph:52 - [Graph] ================ SORTING
+2026-06-27 11:14:48 TRACE Graph:52 - [Graph] =============== DONE SORTING
+2026-06-27 11:14:48 TRACE Graph:52 - [Graph] ====== SORTED NODES
+2026-06-27 11:14:48 TRACE Graph:52 - [Graph] ====== END SORTED NODES
+2026-06-27 11:22:32 DEBUG TestNG:82 - suiteXmlPath: "D:\Core_Java\workspace\testng.xml"
+2026-06-27 11:22:32 TRACE Graph:52 - [Graph] ADDING NODE BaseClass.setup(java.lang.String,java.lang.String)[pri:0, instance:null] -1422203584
+2026-06-27 11:22:32 TRACE Graph:52 - [Graph] ================ SORTING
+2026-06-27 11:22:32 TRACE Graph:52 - [Graph] =============== DONE SORTING
+2026-06-27 11:22:32 TRACE Graph:52 - [Graph] ====== SORTED NODES
+2026-06-27 11:22:32 TRACE Graph:52 - [Graph] ====== END SORTED NODES
+2026-06-27 11:22:32 TRACE Graph:52 - [Graph] ADDING NODE BaseClass.teardown()[pri:0, instance:null] 828881271
+2026-06-27 11:22:32 TRACE Graph:52 - [Graph] ================ SORTING
+2026-06-27 11:22:32 TRACE Graph:52 - [Graph] =============== DONE SORTING
+2026-06-27 11:22:32 TRACE Graph:52 - [Graph] ====== SORTED NODES
+2026-06-27 11:22:32 TRACE Graph:52 - [Graph] ====== END SORTED NODES
+2026-06-27 11:22:32 TRACE Graph:52 - [Graph] ADDING NODE TC_AddProducttocart.Addtocart()[pri:0, instance:testCases.TC_AddProducttocart@7b94089b] -1419152580
+2026-06-27 11:22:32 TRACE Graph:52 - [Graph] ================ SORTING
+2026-06-27 11:22:32 TRACE Graph:52 - [Graph] =============== DONE SORTING
+2026-06-27 11:22:32 TRACE Graph:52 - [Graph] ====== SORTED NODES
+2026-06-27 11:22:32 TRACE Graph:52 - [Graph] ====== END SORTED NODES
+2026-06-27 11:22:32 INFO  Utils:112 - [TestNG] Running:
+  D:\Core_Java\workspace\testng.xml
+
+2026-06-27 11:22:40 INFO  TC_AddProducttocart:17 - ******************LoginTest Started******************
+2026-06-27 11:22:44 INFO  TC_AddProducttocart:24 - ******************Log in Sucessfull ******************
+2026-06-27 11:22:45 INFO  TC_AddProducttocart:29 - ******************clicked on Men Collection ******************
+2026-06-27 11:22:55 INFO  TC_AddProducttocart:32 - ******************clicked on Img52 ******************
+2026-06-27 11:22:59 TRACE Graph:52 - [Graph] ADDING NODE TC_AddProducttocart.Addtocart()[pri:0, instance:testCases.TC_AddProducttocart@7b94089b] -1419152580
+2026-06-27 11:22:59 TRACE Graph:52 - [Graph] ================ SORTING
+2026-06-27 11:22:59 TRACE Graph:52 - [Graph] =============== DONE SORTING
+2026-06-27 11:22:59 TRACE Graph:52 - [Graph] ====== SORTED NODES
+2026-06-27 11:22:59 TRACE Graph:52 - [Graph] ====== END SORTED NODES
+2026-06-27 18:33:41 DEBUG TestNG:82 - suiteXmlPath: "D:\Core_Java\workspace\testng.xml"
+2026-06-27 18:33:41 TRACE Graph:52 - [Graph] ADDING NODE BaseClass.setup(java.lang.String,java.lang.String)[pri:0, instance:null] -1422203584
+2026-06-27 18:33:41 TRACE Graph:52 - [Graph] ================ SORTING
+2026-06-27 18:33:41 TRACE Graph:52 - [Graph] =============== DONE SORTING
+2026-06-27 18:33:41 TRACE Graph:52 - [Graph] ====== SORTED NODES
+2026-06-27 18:33:41 TRACE Graph:52 - [Graph] ====== END SORTED NODES
+2026-06-27 18:33:41 TRACE Graph:52 - [Graph] ADDING NODE BaseClass.teardown()[pri:0, instance:null] 828881271
+2026-06-27 18:33:41 TRACE Graph:52 - [Graph] ================ SORTING
+2026-06-27 18:33:41 TRACE Graph:52 - [Graph] =============== DONE SORTING
+2026-06-27 18:33:41 TRACE Graph:52 - [Graph] ====== SORTED NODES
+2026-06-27 18:33:41 TRACE Graph:52 - [Graph] ====== END SORTED NODES
+2026-06-27 18:33:41 TRACE Graph:52 - [Graph] ADDING NODE TC_AddProducttocart.Addtocart()[pri:0, instance:testCases.TC_AddProducttocart@3899782c] 1752097485
+2026-06-27 18:33:41 TRACE Graph:52 - [Graph] ================ SORTING
+2026-06-27 18:33:41 TRACE Graph:52 - [Graph] =============== DONE SORTING
+2026-06-27 18:33:41 TRACE Graph:52 - [Graph] ====== SORTED NODES
+2026-06-27 18:33:41 TRACE Graph:52 - [Graph] ====== END SORTED NODES
+2026-06-27 18:33:53 INFO  TC_AddProducttocart:17 - ******************LoginTest Started******************
+2026-06-27 18:33:56 INFO  TC_AddProducttocart:24 - ******************Log in Sucessfull ******************
+2026-06-27 18:33:57 INFO  TC_AddProducttocart:29 - ******************clicked on Men Collection ******************
+2026-06-27 18:34:07 INFO  TC_AddProducttocart:32 - ******************clicked on Img52 ******************
+2026-06-27 18:34:12 TRACE Graph:52 - [Graph] ADDING NODE TC_AddProducttocart.Addtocart()[pri:0, instance:testCases.TC_AddProducttocart@3899782c] 1752097485
+2026-06-27 18:34:12 TRACE Graph:52 - [Graph] ================ SORTING
+2026-06-27 18:34:12 TRACE Graph:52 - [Graph] =============== DONE SORTING
+2026-06-27 18:34:12 TRACE Graph:52 - [Graph] ====== SORTED NODES
+2026-06-27 18:34:12 TRACE Graph:52 - [Graph] ====== END SORTED NODES
+2026-06-27 18:46:32 DEBUG TestNG:82 - suiteXmlPath: "D:\Core_Java\workspace\testng.xml"
+2026-06-27 18:46:33 TRACE Graph:52 - [Graph] ADDING NODE BaseClass.setup(java.lang.String,java.lang.String)[pri:0, instance:null] -1422203584
+2026-06-27 18:46:33 TRACE Graph:52 - [Graph] ================ SORTING
+2026-06-27 18:46:33 TRACE Graph:52 - [Graph] =============== DONE SORTING
+2026-06-27 18:46:33 TRACE Graph:52 - [Graph] ====== SORTED NODES
+2026-06-27 18:46:33 TRACE Graph:52 - [Graph] ====== END SORTED NODES
+2026-06-27 18:46:33 TRACE Graph:52 - [Graph] ADDING NODE BaseClass.teardown()[pri:0, instance:null] 828881271
+2026-06-27 18:46:33 TRACE Graph:52 - [Graph] ================ SORTING
+2026-06-27 18:46:33 TRACE Graph:52 - [Graph] =============== DONE SORTING
+2026-06-27 18:46:33 TRACE Graph:52 - [Graph] ====== SORTED NODES
+2026-06-27 18:46:33 TRACE Graph:52 - [Graph] ====== END SORTED NODES
+2026-06-27 18:46:33 TRACE Graph:52 - [Graph] ADDING NODE TC_AddProducttocart.Addtocart()[pri:0, instance:testCases.TC_AddProducttocart@3899782c] 1752097485
+2026-06-27 18:46:33 TRACE Graph:52 - [Graph] ================ SORTING
+2026-06-27 18:46:33 TRACE Graph:52 - [Graph] =============== DONE SORTING
+2026-06-27 18:46:33 TRACE Graph:52 - [Graph] ====== SORTED NODES
+2026-06-27 18:46:33 TRACE Graph:52 - [Graph] ====== END SORTED NODES
+2026-06-27 18:46:43 INFO  TC_AddProducttocart:17 - ******************LoginTest Started******************
+2026-06-27 18:46:45 INFO  TC_AddProducttocart:24 - ******************Log in Sucessfull ******************
+2026-06-27 18:46:47 INFO  TC_AddProducttocart:29 - ******************clicked on Men Collection ******************
+2026-06-27 18:46:57 INFO  TC_AddProducttocart:32 - ******************clicked on Img52 ******************
+2026-06-27 18:47:00 TRACE Graph:52 - [Graph] ADDING NODE TC_AddProducttocart.Addtocart()[pri:0, instance:testCases.TC_AddProducttocart@3899782c] 1752097485
+2026-06-27 18:47:00 TRACE Graph:52 - [Graph] ================ SORTING
+2026-06-27 18:47:00 TRACE Graph:52 - [Graph] =============== DONE SORTING
+2026-06-27 18:47:00 TRACE Graph:52 - [Graph] ====== SORTED NODES
+2026-06-27 18:47:00 TRACE Graph:52 - [Graph] ====== END SORTED NODES
